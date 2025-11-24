@@ -1,0 +1,10 @@
+<img width="1920" height="1080" alt="Snimak ekrana (34)" src="https://github.com/user-attachments/assets/27ea2c83-8133-48fa-a29d-2ca8d12cc656" />
+<img width="1920" height="1080" alt="Snimak ekrana (33)" src="https://github.com/user-attachments/assets/770a4f0b-8ff8-4a19-85d6-0a1721e74e7c" />
+<img width="1920" height="1080" alt="Snimak ekrana (32)" src="https://github.com/user-attachments/assets/5c7d2ce7-90ea-4db6-913b-d55a180cc866" />
+<img width="1920" height="1080" alt="Snimak ekrana (31)" src="https://github.com/user-attachments/assets/955f7c63-33ea-4a81-a5bc-145bd3151e0c" />
+<img width="1920" height="1080" alt="Snimak ekrana (30)" src="https://github.com/user-attachments/assets/9df39817-8444-4d20-bf5a-dbff4846fc6a" />
+<img width="1920" height="1080" alt="Snimak ekrana (29)" src="https://github.com/user-attachments/assets/8c1f99bf-3f13-477d-bfcf-3ef352304072" />
+<img width="1920" height="1080" alt="Snimak ekrana (28)" src="https://github.com/user-attachments/assets/0b275182-93a0-4642-9c9d-7ff9904bb3cb" />
+<img width="1920" height="1080" alt="Snimak ekrana (27)" src="https://github.com/user-attachments/assets/d7a59a47-3384-4dad-9b9d-195c97bd8eaa" />
+<img width="1920" height="1080" alt="Snimak ekrana (26)" src="https://github.com/user-attachments/assets/adca4b5f-5807-4413-88b0-e96dbd6c252a" />
+<img width="1920" height="1080" alt="Snimak ekrana (25)" src="https://github.com/user-attachments/assets/f6812ccf-74e5-4925-be34-a655618bcad5" />
